@@ -2,7 +2,6 @@
 #include <unistd.h>
 #include <string.h>
 #include <stdbool.h>
-#include <math.h>
 
 #define MAX_SIZE 8192
 
@@ -18,7 +17,7 @@ int handle_file(char *name) {
 		output = fopen(outname, "w");
 	if (!output)
 		goto err_output;
-	f = !strncmp(name, "stdin", fmin(strlen(name), strlen("stdin"))) ? stdin : fopen(name , "r");
+	f = !strcmp(name, "stdin") ? stdin : fopen(name , "r");
 	if (!f) {
 		fprintf(stderr, "error opening file with name: %s\n", name);
 		goto err_fileptr;
