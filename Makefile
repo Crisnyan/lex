@@ -15,11 +15,11 @@ $(NAME): $(OBJ) $(INCLUDE) Makefile
 	${CC} $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -rf $(OBJS)
+	rm -rf $(OBJ)
 
 fclean: clean
 	$(RM) $(NAME)
-	make fclean -C libl
+#	make fclean -C libl
 
 good: all clean
 

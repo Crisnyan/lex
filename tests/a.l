@@ -1,8 +1,8 @@
-%{
-/* C code to be copied verbatim */
-#include <stdio.h>
-%}
-
+// %{
+// /* C code to be copied verbatim */
+// #include <stdio.h>
+// %}
+//
 %option noyywrap
 
 %%
