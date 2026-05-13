@@ -1,0 +1,2 @@
+lex <file> ... ignores files after first arg file and concatenates them into the output file,
+but does check to open each one and throws error
